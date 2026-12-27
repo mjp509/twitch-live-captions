@@ -1,0 +1,12 @@
+{
+  "name": "twitch-live-captions",
+  "version": "1.0.0",
+  "description": "Free live captions for your stream: hears your mic, types what you say on screen in OBS, all on your own PC.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node dev-server.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

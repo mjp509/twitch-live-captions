@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live captions overlay</title>
+  <link rel="stylesheet" href="js/caption-box.css">
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
+    #stage { height: 100%; }
+    #hint { position: absolute; inset: 0; display: grid; place-items: center; font: 20px system-ui, sans-serif; background: #121014; color: #f1eef3; }
+    #hint[hidden] { display: none; }
+    #hint a { color: #f47ee4; }
+  </style>
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="hint" hidden><p>This page is for OBS. <a href="./">Set up your captions here.</a></p></div>
+  <script type="module" src="js/overlay.js"></script>
+</body>
+</html>
