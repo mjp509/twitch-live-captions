@@ -57,3 +57,5 @@ No build step and nothing to install. `npm start` runs the page on http://localh
 The page listens to the mic, a worker turns it into text with [Moonshine](https://github.com/moonshine-ai/moonshine), and the text goes through OBS's WebSocket server to a browser source (`overlay.html`). OBS doesn't allow microphones inside browser sources, which is why the page runs in a normal browser.
 
 Code is under the [MIT license](LICENSE). Moonshine is also MIT, see `vendor/moonshine/LICENSE`.
+
+Not affiliated with or endorsed by Twitch or the OBS Project. Twitch is a trademark of Twitch Interactive, Inc.
