@@ -59,3 +59,5 @@ The page listens to the mic, a worker turns it into text with [Moonshine](https:
 Code is under the [MIT license](LICENSE). Moonshine is also MIT, see `vendor/moonshine/LICENSE`.
 
 Not affiliated with or endorsed by Twitch or the OBS Project. Twitch is a trademark of Twitch Interactive, Inc.
+
+Made by [itsmotch](https://twitch.tv/itsmotch). More stream tools at [itsmotch.com](https://itsmotch.com).
